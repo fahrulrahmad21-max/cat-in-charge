@@ -18,6 +18,8 @@ assert 1 <= len(LINE) <= 200, len(LINE)
 
 
 def main() -> None:
+    # Deterministic output: the same line on every run, no trailing newline,
+    # so the judged text is exactly the 189-character auto-reply above.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
